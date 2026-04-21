@@ -25,11 +25,7 @@ INSERT INTO Bookings (room_id, status) VALUES
 (2,'COMPLETED'),
 (2,'FAILED'),
 (3,'COMPLETED');
-/*
-Chỉ cần 1 giá trị NULL trong subquery
-Toàn bộ điều kiện NOT IN trở thành UNKNOWN
-Query trả về 0 dòng
-*/
+
 SELECT r.room_id, r.room_name
 FROM Rooms r
 LEFT JOIN Bookings b 
